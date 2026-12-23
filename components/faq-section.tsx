@@ -74,7 +74,7 @@ export function FaqSection({
   return (
     <div
       className={cn(
-        "mx-auto w-full max-w-6xl relative border-x border-border",
+        "mx-auto w-full max-w-7xl relative border-x border-border",
         className
       )}
       {...props}

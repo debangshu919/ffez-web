@@ -14,7 +14,7 @@ export function DiagonalHatch({
 }: DiagonalHatchProps) {
   return (
     <div className={cn("w-full border-b border-border bg-background relative", className)}>
-      <div className="mx-auto max-w-6xl relative border-x border-border h-9 sm:h-10">
+      <div className="mx-auto max-w-7xl relative border-x border-border h-9 sm:h-10">
         <div className="w-full h-full bg-diagonal-hatch" />
         {showTopCrosshairs && (
           <>

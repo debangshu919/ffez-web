@@ -18,19 +18,19 @@ export default function Home() {
       {/* Hero Section - Permanently Dark Mode */}
       <section className="dark w-full bg-background text-foreground relative flex flex-col">
         {/* Main Framed Hero Text Container Continuous with Navbar Guidelines */}
-        <main className="mx-auto max-w-6xl relative isolate border-x border-border flex-1 w-full flex flex-col items-center justify-center px-4 sm:px-6 pt-20 sm:pt-24 md:pt-28 pb-20 sm:pb-24 border-b border-border overflow-hidden">
+        <main className="mx-auto max-w-7xl relative isolate border-x border-border flex-1 w-full flex flex-col items-center justify-center px-4 sm:px-6 pt-20 sm:pt-24 md:pt-28 pb-20 sm:pb-24 border-b border-border overflow-hidden">
           <DitherField
             pattern="horizon"
             color="var(--primary)"
             dotSize={2}
             className="absolute inset-x-0 bottom-0 h-[480px] pointer-events-none z-0 [mask-image:linear-gradient(to_top,black_25%,black_65%,transparent_100%)]"
           />
-          <div className="flex flex-col items-center text-center max-w-4xl mx-auto relative z-10">
+          <div className="flex flex-col items-center text-center max-w-5xl mx-auto relative z-10">
             {/* Eyebrow: Interactive Cargo Install Pill with CAD Corner Brackets */}
             <HeroCommandPill />
 
             {/* Hero Headline */}
-            <h1 className="mt-8 sm:mt-10 font-heading text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold tracking-tight text-foreground leading-[1.15]">
+            <h1 className="mt-8 sm:mt-10 font-heading text-4xl sm:text-5xl md:text-6xl lg:text-[68px] font-semibold tracking-tight text-foreground leading-[1.15]">
               One simple command for any video you need to{" "}
               <RotatingText
                 texts={["mute.", "compress.", "trim.", "convert."]}
@@ -41,7 +41,7 @@ export default function Home() {
               />
             </h1>
 
-            <p className="mt-6 sm:mt-7 text-base sm:text-lg text-muted-foreground max-w-xl text-center leading-relaxed font-sans">
+            <p className="mt-6 sm:mt-7 text-base sm:text-lg text-muted-foreground max-w-2xl text-center leading-relaxed font-sans">
               Short local commands for clips you need to clean up, size, or
               convert.
             </p>
@@ -65,7 +65,7 @@ export default function Home() {
 
         {/* Hero Preview Section & Target Presets Integration Block */}
         <div className="w-full border-b border-border bg-background relative">
-          <div className="mx-auto max-w-6xl relative border-x border-border">
+          <div className="mx-auto max-w-7xl relative border-x border-border">
             <HeroPreview />
             <Integrations />
 
@@ -92,9 +92,10 @@ export default function Home() {
         id="faq"
         className="w-full scroll-mt-20 border-b border-border bg-background text-foreground relative"
       >
-        <DiagonalHatch className="dark" showTopCrosshairs showBottomCrosshairs />
         <FaqSection />
       </section>
+
+      <DiagonalHatch className="dark" showTopCrosshairs showBottomCrosshairs />
 
       {/* Final Call to Action - Efferd Cta-12 */}
       <section className="w-full bg-background text-foreground relative">

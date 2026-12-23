@@ -26,7 +26,7 @@ export function LegalPage({
 }: LegalPageProps) {
   return (
     <div className="dark flex flex-1 flex-col bg-background text-foreground">
-      <main className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col border-x border-border">
+      <main className="relative mx-auto flex w-full max-w-7xl flex-1 flex-col border-x border-border">
         <Crosshair type="plus" className="-top-[7px] -left-[7px]" />
         <Crosshair type="plus" className="-top-[7px] -right-[7px]" />
 
@@ -61,13 +61,13 @@ export function LegalPage({
             <p className="text-sm text-muted-foreground">
               Updated {LEGAL_UPDATED}
             </p>
-            <h1 className="mt-4 max-w-2xl font-heading text-3xl font-semibold tracking-tight text-foreground sm:text-4xl md:text-5xl leading-[1.15]">
+            <h1 className="mt-4 max-w-3xl font-heading text-3xl font-semibold tracking-tight text-foreground sm:text-4xl md:text-5xl leading-[1.15]">
               {title}
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
               {description}
             </p>
-            <div className="legal-copy mt-12 max-w-2xl">{children}</div>
+            <div className="legal-copy mt-12 max-w-3xl">{children}</div>
           </article>
         </div>
 

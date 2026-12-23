@@ -123,7 +123,7 @@ export function Integrations() {
     <div className="relative w-full border-t border-border bg-background/60 overflow-hidden">
       <FullWidthDivider position="top" />
 
-      <div className="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center px-6 sm:px-10 py-20 sm:py-24 relative z-10">
+      <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center px-4 sm:px-8 py-20 sm:py-24 relative z-10">
         <div className="lg:col-span-6 flex flex-col items-start gap-6">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[40px] font-semibold tracking-tight text-foreground leading-[1.15]">
             Export clips that fit upload limits on{" "}
@@ -138,7 +138,7 @@ export function Integrations() {
             />
           </h2>
 
-          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed font-sans max-w-md">
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed font-sans max-w-xl">
             Pass a platform target.{" "}
             <span className="text-foreground font-medium">ffez</span> sizes the
             clip to fit.

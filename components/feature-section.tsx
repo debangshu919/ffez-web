@@ -23,7 +23,7 @@ export function FeatureSection({
   return (
     <div
       className={cn(
-        "mx-auto w-full max-w-6xl relative border-x border-border py-24 sm:py-28 md:py-32",
+        "mx-auto w-full max-w-7xl relative border-x border-border py-24 sm:py-28 md:py-32",
         className
       )}
       {...props}
@@ -31,11 +31,11 @@ export function FeatureSection({
       <Crosshair type="plus" className="-top-[7px] -left-[7px]" />
       <Crosshair type="plus" className="-top-[7px] -right-[7px]" />
 
-      <div className="max-w-2xl space-y-5 px-6 sm:px-10 mb-16 sm:mb-20">
+      <div className="max-w-3xl space-y-5 px-4 sm:px-6 mb-16 sm:mb-20">
         <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-foreground leading-[1.15]">
           Four jobs. Short commands.
         </h2>
-        <p className="text-base sm:text-lg text-muted-foreground leading-relaxed font-sans max-w-xl">
+        <p className="text-base sm:text-lg text-muted-foreground leading-relaxed font-sans">
           Mute a clip, pull the audio, size it for a platform, or preview the
           FFmpeg flags first.
         </p>
@@ -75,7 +75,7 @@ export function FeatureCard({
         <h3 className="font-heading font-medium text-foreground text-xl sm:text-2xl">
           {feature.title}
         </h3>
-        <p className="text-muted-foreground text-sm sm:text-base leading-relaxed font-sans max-w-sm">
+        <p className="text-muted-foreground text-sm sm:text-base leading-relaxed font-sans max-w-md">
           {feature.description}
         </p>
         <p className="pt-3 font-mono text-xs sm:text-[13px] text-foreground/80">

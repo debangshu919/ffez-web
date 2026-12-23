@@ -77,7 +77,7 @@ export function CtaSection({
   return (
     <div
       className={cn(
-        "mx-auto w-full max-w-6xl relative border-x border-border flex flex-col items-center justify-center text-center px-6 sm:px-10 lg:px-16 py-24 sm:py-28 md:py-36 overflow-hidden bg-background",
+        "mx-auto w-full max-w-7xl relative border-x border-border flex flex-col items-center justify-center text-center px-6 sm:px-10 lg:px-16 py-24 sm:py-28 md:py-36 overflow-hidden bg-background",
         className
       )}
       {...props}
@@ -88,7 +88,7 @@ export function CtaSection({
         {heading}
       </h2>
 
-      <p className="relative z-10 mt-5 sm:mt-6 text-balance text-center font-sans text-muted-foreground text-base sm:text-lg leading-relaxed max-w-xl">
+      <p className="relative z-10 mt-5 sm:mt-6 text-balance text-center font-sans text-muted-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
         {subheading}
       </p>
 

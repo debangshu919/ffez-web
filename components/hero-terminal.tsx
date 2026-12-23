@@ -181,7 +181,7 @@ export function HeroTerminal() {
   const showBottomPrompt = currentPhaseOrder >= PHASE_ORDER.done_prompt;
 
   return (
-    <div className="w-full max-w-3xl mx-auto rounded-lg border border-white/15 bg-[#121214] shadow-2xl shadow-black/70 overflow-hidden font-mono text-left">
+    <div className="w-full max-w-4xl mx-auto rounded-lg border border-white/15 bg-[#121214] shadow-2xl shadow-black/70 overflow-hidden font-mono text-left">
       {/* macOS Terminal Titlebar */}
       <div className="relative flex items-center justify-between px-4 h-9 bg-[#1c1c1f] border-b border-white/10 select-none">
         {/* Left: macOS Traffic Light Buttons */}
