@@ -10,7 +10,6 @@ import { RainbowButton } from "@/components/ui/rainbow-button";
 import { FeatureSection } from "@/components/feature-section";
 import { FaqSection } from "@/components/faq-section";
 import { CtaSection } from "@/components/cta-section";
-import { FooterSection as Footer } from "@/components/footer-section";
 import { GITHUB_DOCS_URL } from "@/lib/constants";
 
 export default function Home() {
@@ -19,7 +18,7 @@ export default function Home() {
       {/* Hero Section - Permanently Dark Mode */}
       <section className="dark w-full bg-background text-foreground relative flex flex-col">
         {/* Main Framed Hero Text Container Continuous with Navbar Guidelines */}
-        <main className="mx-auto max-w-6xl relative isolate border-x border-border flex-1 w-full flex flex-col items-center justify-center px-4 sm:px-6 pt-16 sm:pt-20 md:pt-24 pb-16 sm:pb-20 border-b border-border overflow-hidden">
+        <main className="mx-auto max-w-6xl relative isolate border-x border-border flex-1 w-full flex flex-col items-center justify-center px-4 sm:px-6 pt-20 sm:pt-24 md:pt-28 pb-20 sm:pb-24 border-b border-border overflow-hidden">
           <DitherField
             pattern="horizon"
             color="var(--primary)"
@@ -31,7 +30,7 @@ export default function Home() {
             <HeroCommandPill />
 
             {/* Hero Headline */}
-            <h1 className="mt-6 sm:mt-8 font-heading text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold tracking-tight text-foreground leading-[1.15]">
+            <h1 className="mt-8 sm:mt-10 font-heading text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold tracking-tight text-foreground leading-[1.15]">
               One simple command for any video you need to{" "}
               <RotatingText
                 texts={["mute.", "compress.", "trim.", "convert."]}
@@ -42,16 +41,12 @@ export default function Home() {
               />
             </h1>
 
-            {/* Hero Subheadline */}
-            <p className="mt-5 sm:mt-6 text-base sm:text-lg text-muted-foreground max-w-2xl text-center leading-relaxed font-sans">
-              Clean up clips without launching a heavy video editor or uploading files to
-              random websites.{" "}
-              <span className="text-foreground font-medium">ffez</span> gives you
-              fast, simple commands that run entirely on your own computer.
+            <p className="mt-6 sm:mt-7 text-base sm:text-lg text-muted-foreground max-w-xl text-center leading-relaxed font-sans">
+              Short local commands for clips you need to clean up, size, or
+              convert.
             </p>
 
-            {/* Hero CTA Action Buttons */}
-            <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+            <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
               <RainbowButton asChild className="w-full sm:w-auto">
                 <Link href="#features">Get Started</Link>
               </RainbowButton>
@@ -87,7 +82,7 @@ export default function Home() {
       {/* Core Architectural Guarantees - Efferd Features-3 */}
       <section
         id="features"
-        className="w-full border-b border-border bg-background text-foreground relative"
+        className="w-full scroll-mt-20 border-b border-border bg-background text-foreground relative"
       >
         <FeatureSection />
       </section>
@@ -95,7 +90,7 @@ export default function Home() {
       {/* Frequently Asked Questions */}
       <section
         id="faq"
-        className="w-full border-b border-border bg-background text-foreground relative"
+        className="w-full scroll-mt-20 border-b border-border bg-background text-foreground relative"
       >
         <DiagonalHatch className="dark" showTopCrosshairs showBottomCrosshairs />
         <FaqSection />
@@ -106,8 +101,6 @@ export default function Home() {
         <CtaSection />
       </section>
 
-      {/* Footer Section - Efferd Footer-2 */}
-      <Footer />
     </div>
   );
 }

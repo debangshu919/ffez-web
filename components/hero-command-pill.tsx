@@ -1,8 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { HugeiconsIcon } from "@hugeicons/react";
-import { Copy01Icon, Tick01Icon } from "@hugeicons/core-free-icons";
+import { CheckIcon, CopyIcon } from "@/components/icons";
 import { INSTALL_COMMAND } from "@/lib/constants";
 
 const COPY_FEEDBACK_DURATION_MS = 2000;
@@ -78,15 +77,12 @@ export function HeroCommandPill() {
         {/* Copy action icon & feedback */}
         <div className="flex items-center pl-2 border-l border-border/60 text-muted-foreground group-hover:text-foreground">
           {copied ? (
-            <span className="flex items-center gap-1 font-mono text-[11px] text-primary font-medium animate-in fade-in zoom-in duration-150">
-              <HugeiconsIcon icon={Tick01Icon} className="h-3.5 w-3.5" />
-              <span>Copied!</span>
+            <span className="flex items-center gap-1 font-mono text-[11px] text-primary font-medium">
+              <CheckIcon className="h-3.5 w-3.5" />
+              <span>Copied</span>
             </span>
           ) : (
-            <HugeiconsIcon
-              icon={Copy01Icon}
-              className="h-3.5 w-3.5 transition-transform duration-150 group-hover:scale-110"
-            />
+            <CopyIcon className="h-3.5 w-3.5 transition-transform duration-150 group-hover:scale-110 motion-reduce:transition-none" />
           )}
         </div>
       </button>

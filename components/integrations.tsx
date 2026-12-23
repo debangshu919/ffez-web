@@ -14,6 +14,7 @@ import {
 } from "@fortawesome/free-brands-svg-icons";
 import { cn } from "@/lib/utils";
 import { FullWidthDivider } from "@/components/full-width-divider";
+import { CheckIcon, CopyIcon } from "@/components/icons";
 import { RotatingText, type RotatingTextRef } from "@/components/ui/rotating-text";
 
 interface PlatformData {
@@ -122,10 +123,8 @@ export function Integrations() {
     <div className="relative w-full border-t border-border bg-background/60 overflow-hidden">
       <FullWidthDivider position="top" />
 
-      <div className="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center px-4 sm:px-8 py-14 sm:py-18 relative z-10">
-        {/* Left Content: Headline, Description & CLI Command Preview */}
-        <div className="lg:col-span-6 flex flex-col items-start gap-4 sm:gap-5">
-          {/* Section Headline */}
+      <div className="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center px-6 sm:px-10 py-20 sm:py-24 relative z-10">
+        <div className="lg:col-span-6 flex flex-col items-start gap-6">
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[40px] font-semibold tracking-tight text-foreground leading-[1.15]">
             Export clips that fit upload limits on{" "}
             <RotatingText
@@ -139,28 +138,35 @@ export function Integrations() {
             />
           </h2>
 
-          {/* Subhead Explanation */}
-          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed font-sans max-w-xl">
-            Skip manual bitrate math and rejected uploads. Pass a target and{" "}
-            <span className="text-foreground font-medium">ffez</span> handles
-            compression, dimensions, and audio so your clip slides right under
-            destination caps.
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed font-sans max-w-md">
+            Pass a platform target.{" "}
+            <span className="text-foreground font-medium">ffez</span> sizes the
+            clip to fit.
           </p>
 
-          {/* Action Row: Interactive Command Snippet + Documentation Link */}
-          <div className="flex flex-wrap items-center gap-3 pt-2 w-full sm:w-auto">
+          <div className="flex flex-wrap items-center gap-3 pt-1 w-full sm:w-auto">
             <button
               type="button"
               onClick={copyCommand}
-              className="group inline-flex items-center gap-2.5 rounded-lg border border-border/90 bg-card/80 px-3.5 py-2 font-mono text-xs text-foreground transition-all duration-150 hover:border-primary/50 hover:bg-muted/60 active:scale-[0.98] select-none"
+              className="group inline-flex items-center gap-2.5 rounded-none border border-border/90 bg-card/80 px-3.5 py-2 font-mono text-xs text-foreground transition-all duration-150 hover:border-primary/50 hover:bg-muted/60 active:scale-[0.98] select-none"
               title="Click to copy command"
             >
               <span className="text-primary font-bold select-none">$</span>
               <span className="text-foreground/90">
                 {currentCommand}
               </span>
-              <span className="ml-1 text-[10px] text-muted-foreground group-hover:text-primary transition-colors">
-                {copied ? "Copied!" : "Copy"}
+              <span className="ml-1 inline-flex items-center gap-1 text-[10px] text-muted-foreground group-hover:text-primary transition-colors">
+                {copied ? (
+                  <>
+                    <CheckIcon className="size-3 text-primary" />
+                    Copied
+                  </>
+                ) : (
+                  <>
+                    <CopyIcon className="size-3" />
+                    Copy
+                  </>
+                )}
               </span>
             </button>
           </div>

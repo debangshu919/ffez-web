@@ -187,4 +187,101 @@
   .animate-cursor-blink {
     animation: cursor-blink 1s infinite;
   }
+
+  .legal-copy a {
+    color: var(--foreground);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .legal-copy a:hover {
+    color: var(--primary);
+  }
+
+  .icon-check-path {
+    stroke-dasharray: 22;
+    stroke-dashoffset: 0;
+    animation: check-draw 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes check-draw {
+    from {
+      stroke-dashoffset: 22;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  .feature-icon .mute-waves,
+  .feature-icon .mute-slash,
+  .feature-icon .audio-arrow,
+  .feature-icon .audio-wave,
+  .feature-icon .compress-inner,
+  .feature-icon .dryrun-lens,
+  .feature-icon .dryrun-handle {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition:
+      transform 420ms cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .feature-icon .mute-slash {
+    opacity: 0.9;
+  }
+
+  .group:hover .feature-icon-mute .mute-waves,
+  .group:focus-within .feature-icon-mute .mute-waves {
+    transform: scaleY(0.08);
+    opacity: 0.2;
+  }
+
+  .group:hover .feature-icon-mute .mute-slash,
+  .group:focus-within .feature-icon-mute .mute-slash {
+    opacity: 1;
+  }
+
+  .group:hover .feature-icon-audio .audio-arrow,
+  .group:focus-within .feature-icon-audio .audio-arrow {
+    transform: translateX(3px);
+  }
+
+  .group:hover .feature-icon-audio .audio-wave,
+  .group:focus-within .feature-icon-audio .audio-wave {
+    transform: translateX(2px) scaleY(1.15);
+  }
+
+  .group:hover .feature-icon-compress .compress-inner,
+  .group:focus-within .feature-icon-compress .compress-inner {
+    transform: scale(0.72);
+  }
+
+  .group:hover .feature-icon-dryrun .dryrun-lens,
+  .group:focus-within .feature-icon-dryrun .dryrun-lens {
+    transform: translate(-1px, -1px) scale(1.08);
+  }
+
+  .group:hover .feature-icon-dryrun .dryrun-handle,
+  .group:focus-within .feature-icon-dryrun .dryrun-handle {
+    transform: translate(1px, 1px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .icon-check-path {
+      animation: none;
+    }
+
+    .feature-icon .mute-waves,
+    .feature-icon .mute-slash,
+    .feature-icon .audio-arrow,
+    .feature-icon .audio-wave,
+    .feature-icon .compress-inner,
+    .feature-icon .dryrun-lens,
+    .feature-icon .dryrun-handle,
+    .icon-plusminus path {
+      animation: none;
+      transition: none;
+    }
+  }
 }

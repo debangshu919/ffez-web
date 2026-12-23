@@ -164,7 +164,7 @@ export function HeroPreview() {
       </div>
 
       {/* Main Terminal Presentation Container */}
-      <div className="relative z-10 px-4 py-8 sm:px-8 sm:py-12 md:px-12 md:py-16">
+      <div className="relative z-10 px-4 py-12 sm:px-8 sm:py-16 md:px-12 md:py-20">
         <motion.div
           initial={TERMINAL_INITIAL}
           animate={TERMINAL_ANIMATE}
